@@ -1,0 +1,13 @@
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Local environment overrides (if added later)
+.env
+config/config.local.php
